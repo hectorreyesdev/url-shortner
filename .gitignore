@@ -5,3 +5,7 @@ coverage/
 .env
 .env.*
 .DS_Store
+
+# wiki build journal (local-only; docs/ and notes/ stay tracked)
+wiki/raw/
+wiki/logs/
